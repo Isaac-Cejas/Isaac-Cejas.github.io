@@ -1,6 +1,6 @@
 # Isaac Cejas Engineering Portfolio
 
-This is a static portfolio built with HTML, CSS, and browser JavaScript. It has no server, build step, or required paid service. GitHub Pages can publish the files directly after the repository is made public and Pages is enabled.
+This is a static portfolio built with HTML, CSS, and browser JavaScript. It has no server, build step, or required paid service. GitHub Pages publishes the site from this public repository using the included Actions workflow.
 
 ## Pages
 
@@ -18,7 +18,7 @@ To preview locally, open `index.html` in a browser. For navigation that uses que
 
 ## Deployment
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the repository root to GitHub Pages on pushes to `main`. GitHub Pages on a free account requires a public repository. Keep this repository private during development and review; making it public and enabling the live page are separate final steps that require Isaac's approval.
+The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the repository root to GitHub Pages on pushes to `main`. GitHub Pages on a free account requires a public repository. The repository is public and the workflow deploys updates to the live site when changes reach main.
 
 ## Project scope
 
