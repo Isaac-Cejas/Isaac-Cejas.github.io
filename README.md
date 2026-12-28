@@ -5,10 +5,10 @@ This is a static portfolio built with HTML, CSS, and browser JavaScript. It has 
 ## Pages
 
 - `index.html` — home page and keyboard, touch, and button controlled project carousel
-- `portfolio.html` — six case studies and additional engineering work
+- `portfolio.html` — five case studies and additional engineering work
 - `project.html?id=...` — project detail view driven by `assets/js/projects.js`
 - `about.html` — experience, education, and areas of practice
-- `resume.html` — readable résumé with print and save support
+- `resume.html` — readable resume with print and save support
 
 ## Update the site
 
