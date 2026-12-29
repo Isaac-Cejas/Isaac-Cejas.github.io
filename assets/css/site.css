@@ -31,3 +31,29 @@
 /* Larger homepage portrait */
 .hero-profile .hero-headshot{width:124px;height:124px;flex-basis:124px;border-radius:18px}
 @media(max-width:760px){.hero-profile .hero-headshot{width:92px;height:92px;flex-basis:92px;border-radius:15px}}
+
+
+/* Resume page: monochrome and print ready */
+.resume-page{background:#fff;color:#000}
+.resume-page .site-header,.resume-page .site-footer{background:#000;color:#fff;border-color:#000}
+.resume-page .site-header .brand-mark,.resume-page .site-footer .brand-mark{color:#fff;border-color:#fff}
+.resume-page .site-header .brand small,.resume-page .site-footer,.resume-page .main-nav{color:#fff}
+.resume-page .main-nav a.active:after{background:#fff}
+.resume-page .resume-main{max-width:980px;padding:34px 28px 54px}
+.resume-page .resume-toolbar .eyebrow,.resume-page .resume-toolbar-note,.resume-page .resume-footnote{color:#000}
+.resume-page .resume-sheet{padding:clamp(24px,3.5vw,42px);background:#fff;color:#000;border:1px solid #000;box-shadow:none}
+.resume-page .resume-heading{border-color:#000}
+.resume-page .resume-heading h1,.resume-page .resume-subtitle,.resume-page .resume-contact,.resume-page .resume-contact a{color:#000}
+.resume-page .resume-block>h2{color:#000;border-color:#000}
+.resume-page .resume-block p,.resume-page .resume-block ul,.resume-page .resume-entry h3,.resume-page .resume-project h3,.resume-page .resume-entry h3 span,.resume-page .resume-entry .resume-date,.resume-page .resume-meta{color:#000!important}
+.resume-page .resume-project{margin:8px 0 10px}
+.resume-page .resume-project p{line-height:1.5}
+.resume-page .skill-group{display:grid;grid-template-columns:minmax(165px,.34fr) minmax(0,1fr);gap:16px;padding:7px 0;border-bottom:1px solid #000}
+.resume-page .skill-group:last-child{border-bottom:0}
+.resume-page .skill-group h3{margin:0;color:#000;font-size:12px;line-height:1.5}
+.resume-page .skill-group p{margin:0}
+@media(max-width:760px){.resume-page .resume-main{padding:24px 12px 40px}.resume-page .resume-sheet{padding:22px 17px}.resume-page .skill-group{grid-template-columns:1fr;gap:2px;padding:9px 0}.resume-page .resume-contact{line-height:1.8}}
+@media print{.resume-page{background:#fff!important;color:#000!important}.resume-page .resume-sheet{color:#000!important;background:#fff!important;border:0!important;box-shadow:none!important}.resume-page .resume-block>h2,.resume-page .resume-heading,.resume-page .skill-group{border-color:#000!important}.resume-page .resume-page *,.resume-page .resume-contact a{color:#000!important}.resume-page .skill-group{grid-template-columns:155px 1fr;gap:12px}.resume-page .resume-block{break-inside:auto}.resume-page .resume-project,.resume-page .resume-entry,.resume-page .resume-skills{break-inside:avoid}}
+
+/* Resume monochrome print rules */
+@media print{.resume-page *{color:#000!important}.resume-page .resume-sheet{background:#fff!important}.resume-page .resume-heading,.resume-page .resume-block>h2,.resume-page .skill-group{border-color:#000!important}}
