@@ -64,3 +64,15 @@
 .resume-page .resume-entry .resume-date{padding-top:2px;white-space:nowrap}
 @media(max-width:760px){.resume-page .resume-entry h3 span{margin-top:2px;font-size:9px}.resume-page .resume-entry .resume-date{padding-top:0}}
 @media print{.resume-page .resume-entry h3 span{font-size:7.5pt}.resume-page .resume-entry .resume-date{padding-top:0}}
+
+
+/* Resume spacing and name clarity */
+.resume-page .resume-heading h1{letter-spacing:-.035em;word-spacing:.22em}
+.resume-page .resume-block{padding-top:22px}
+.resume-page .resume-block>h2{margin-bottom:13px}
+.resume-page .resume-entry{margin-top:14px}
+.resume-page .resume-block ul{margin:7px 0 14px}
+.resume-page .resume-project{margin:13px 0 16px}
+.resume-page .skill-group{padding:9px 0}
+@media(max-width:760px){.resume-page .resume-heading h1{word-spacing:.14em}.resume-page .resume-block{padding-top:18px}.resume-page .resume-block>h2{margin-bottom:10px}.resume-page .resume-block ul{margin-bottom:12px}.resume-page .resume-project{margin:11px 0 14px}}
+@media print{.resume-page .resume-heading h1{word-spacing:.12em}.resume-page .resume-block{padding-top:9pt}.resume-page .resume-project{margin:5pt 0 6pt}}
