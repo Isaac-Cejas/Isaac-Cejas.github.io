@@ -7,7 +7,7 @@ const imageMarkup = (project, cls = "") => project.image
 function renderHomeCards() {
   const grid = document.getElementById("project-preview-grid");
   if (!grid) return;
-  const featured = ["ppe-patrol", "conveyor", "hiwin"].map((id) => projects.find((p) => p.id === id)).filter(Boolean);
+  const featured = projects.slice(0, 3);
   grid.innerHTML = featured.map((p) => `<a class="project-preview reveal" href="${projectUrl(p.id)}"><div><span class="preview-number">${p.number} / ${p.type.toUpperCase()}</span><h3>${p.shortTitle}</h3><p>${p.cardCopy}</p></div><div class="preview-foot"><span>${p.stage.toUpperCase()}</span><span class="preview-arrow" aria-hidden="true">↗</span></div></a>`).join("");
 }
 
