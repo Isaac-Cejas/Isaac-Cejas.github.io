@@ -57,3 +57,10 @@
 
 /* Resume monochrome print rules */
 @media print{.resume-page *{color:#000!important}.resume-page .resume-sheet{background:#fff!important}.resume-page .resume-heading,.resume-page .resume-block>h2,.resume-page .skill-group{border-color:#000!important}}
+
+/* Make each employer and role distinct on the resume */
+.resume-page .resume-entry{align-items:flex-start}
+.resume-page .resume-entry h3 span{display:block;margin-top:3px;font:500 10px/1.4 var(--mono);letter-spacing:.09em;text-transform:uppercase}
+.resume-page .resume-entry .resume-date{padding-top:2px;white-space:nowrap}
+@media(max-width:760px){.resume-page .resume-entry h3 span{margin-top:2px;font-size:9px}.resume-page .resume-entry .resume-date{padding-top:0}}
+@media print{.resume-page .resume-entry h3 span{font-size:7.5pt}.resume-page .resume-entry .resume-date{padding-top:0}}
